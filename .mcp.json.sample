@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "roku": {
+      "command": "python",
+      "args": ["/absolute/path/to/roku_mcp.py"],
+      "env": { "ROKU_IP": "192.168.1.50" }
+    }
+  }
+}
